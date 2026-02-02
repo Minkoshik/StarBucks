@@ -1,0 +1,727 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121517;
+    font-family: 'Montserrat', sans-serif;
+    color: #FFFFFF;
+    line-height: 1.2;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    gap: 180px;
+}
+
+.logo h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #35C66B;
+}
+
+.logo h1 span {
+    color: #237249;
+}
+
+.nav {
+    display: flex;
+    gap: 180px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #D9D9D9;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 13% 80px;
+}
+
+.one-left-up h1 {
+    font-size: 120px;
+    font-weight: 800;
+    line-height: 0.95;
+    margin-bottom: 70px;
+}
+
+.one-left-up h1 span {
+    color: #35C66B;
+}
+
+.one-left-up p {
+    font-size: 28px;
+    color: #D9D9D9;
+    max-width: 900px;
+    line-height: 1.5;
+    margin-bottom: 70px;
+}
+
+.one-left-up-btn {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #35C66B;
+    color: #FFFFFF;
+    border: none;
+    padding: 30px 80px;
+    border-radius: 40px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.btn-secondary {
+    background-color: #2A2E30;
+    color: #DADADA;
+    border: 1px solid #444;
+    padding: 30px 60px;
+    border-radius: 40px;
+    font-size: 28px;
+}
+
+.one-left-down {
+    display: flex;
+    gap: 80px;
+    margin-top: 80px;
+}
+
+.stat-card h3 {
+    font-size: 90px;
+    font-weight: 100;
+}
+
+.stat-card h3 span {
+    color: #35C66B;
+}
+
+.stat-card p {
+    color: #D9D9D9;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.one-right img {
+    width: 1500px;
+    padding-left: 100px;
+}
+
+.feature {
+    padding: 60px 10%;
+    margin-bottom: 200px;
+}
+
+.feature-card {
+    background-color: #FFFFFF;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 40px;
+}
+
+.feature-item {
+    text-align: center;
+    color: #121517;
+    position: relative;
+}
+
+.feature-item::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(135deg, #35C66B 0%, #237249 100%);
+    border-radius: 50%;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+.feature-item img {
+    width: 400px;
+    position: relative;
+    z-index: 1;
+}
+
+.feature-item h3 {
+    font-size: 45px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.feature-item p {
+    font-size: 30px;
+    color: #121517E5;
+}
+
+.about {
+    padding: 100px 10%;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 400px;
+}
+
+.about-image {
+    position: relative;
+    flex: 1;
+}
+
+.about-image img {
+    width: 90%;
+    border-radius: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.image-bg-rect {
+    position: absolute;
+    width: 90%;
+    height: 100%;
+    border: 4px solid #237249;
+    top: 40px;
+    left: -40px;
+    border-radius: 30px;
+    z-index: 1;
+    background-color: #237249;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h1 {
+    font-size: 120px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 80px;
+}
+
+.about-content h1 span {
+    color: #35C66B;
+}
+
+.about-content p {
+    font-size: 25px;
+    line-height: 1.8;
+    color: #D9D9D9;
+    margin-bottom: 100px;
+}
+
+.cooking-video {
+    position: relative;
+    width: 600px;
+}
+
+.cooking-video img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.btn-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #35C66B;
+    border: none;
+    color: #FFFFFF;
+    padding: 15px 40px;
+    border-radius: 70px;
+    font-weight: 700;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.products {
+    padding: 100px 10%;
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+}
+
+.products-header p {
+    font-size: 28px;
+    color: #D9D9D9;
+    line-height: 1.8;
+}
+
+.products-title h1 {
+    font-size: 120px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.products-title h1 span {
+    color: #35C66B;
+}
+
+.products-desc {
+    color: #888;
+    max-width: 450px;
+    text-align: right;
+    line-height: 1.5;
+}
+
+.products-grid {
+    display: flex;
+    gap: 155px;
+    justify-content: center;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #DADADA;
+    border-radius: 40px;
+    padding: 50px 35px;
+    width: 500px;
+    height: 1000px;
+    padding-bottom: 250px;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card::before {
+    content: "";
+    position: absolute;
+    width: 350px; 
+    height: 350px;
+    background: linear-gradient(135deg, #35C66B 0%, #237249 100%);
+    border-radius: 50%;
+    top: 100px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.product-card img {
+    position: relative;
+    top: 60px;
+    width: 1050px;
+    padding-left: 60px;
+    z-index: 2;
+}
+
+.product-card h3 {
+    font-size: 60px;
+    font-weight: 400;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.product-card p {
+    font-size: 29px;
+    text-align: center;
+    color: #D9D9D9;
+}
+
+.price h1{
+    position: relative;
+    right: 50px;
+}
+
+.volume p{
+    position: relative;
+    top: 10px;
+    left: 20px;
+    color: #D9D9D9;
+    font-size: 24px;
+    font-weight: 200;
+}
+
+.btn-buy {
+    background-color: #35C66B;
+    border: none;
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.events {
+    padding: 100px 10%;
+}
+
+.events-title {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.events-title h1 {
+    font-size: 120px;
+    font-weight: 800;
+    margin-bottom: 50px;
+}
+
+.events-title h1 span {
+    color: #35C66B;
+}
+
+.events-title p {
+    padding-top: 50px;
+    color: #D9D9D9;
+    font-size: 28px;
+    line-height: 1.8;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-item {
+    position: relative;
+    border-radius: 35px;
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.event-item img {
+    border-radius: 29px;
+    filter: brightness(40%);
+}
+
+.event-item.large {
+    grid-column: span 2;
+}
+
+.event-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.event-content {
+    position: relative;
+}
+
+.event-content h4 {
+    font-size: 50px;
+    font-weight: 200;
+    margin-bottom: 140px;
+}
+
+.btn-more {
+    background-color: #35C66B;
+    border: none;
+    padding: 30px 90px;
+    border-radius: 60px;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.contacts {
+    padding: 100px 10%;
+}
+
+.contacts-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+
+.contacts-content h1 {
+    font-size: 120px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 80px;
+}
+
+.contacts-content h1 span {
+    color: #35C66B;
+}
+
+.contacts-content p {
+    font-size: 28px;
+    color: #D9D9D9;
+    max-width: 600px;
+    margin-bottom: 80px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-item span {
+    font-size: 40px;
+}
+
+.contact-icon {
+    width: 35px;
+}
+
+.contact-item span {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.contacts-image {
+    position: relative;
+    flex: 1;
+    max-width: 500px;
+}
+
+.contacts-image img {
+    width: 100%;
+    border-radius: 30px;
+    position: relative;
+}
+
+.image-bg-rect-contacts {
+    position: absolute;
+    background-color: #237249;
+    width: 100%;
+    height: 100%;
+    border: 4px solid #237249;
+    top: 40px;
+    left: 40px;
+    border-radius: 30px;
+}
+
+.footer {
+    background-color: #0D0F10;
+    padding: 80px 10% 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-footer {
+    font-size: 32px;
+    font-weight: 800;
+    color: #35C66B;
+    margin-bottom: 15px;
+}
+
+.logo-footer span {
+    color: #FFFFFF;
+}
+
+.footer-phone {
+    font-size: 20px;
+    font-weight: 700;
+    color: #35C66B;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 190px;
+}
+
+.footer-col h4 {
+    margin-bottom: 25px;
+    color: #BBB3B3;
+}
+
+.footer-col a {
+    display: block;
+    color: #777;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.scroll-up {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #35C66B;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #35C66B;
+    font-size: 24px;
+}
+
+
+
+
+@media (max-width: 430px) {
+    .header, .one, .about, .products, .events, .contacts, .footer {
+        padding: 40px 20px;
+        gap: 30px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .one-left-up h1, 
+    .about-content h1, 
+    .products-title h1, 
+    .events-title h1, 
+    .contacts-content h1 {
+        font-size: 48px;
+        line-height: 1.1;
+    }
+
+    .one-left-up p, 
+    .about-content p, 
+    .products-header p {
+        font-size: 18px;
+        max-width: 100%;
+    }
+
+    .one-left-up-btn {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .btn-primary, .btn-secondary, .btn-buy, .btn-more {
+        width: 100%;
+        font-size: 20px;
+        padding: 20px;
+    }
+
+    .one-right img {
+        width: 110%; 
+        padding-left: 0;
+    }
+
+    .about-image img, .cooking-video, .contacts-image {
+        width: 100%;
+    }
+
+    .products-grid {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .product-card {
+        width: 100%;
+        height: auto;
+        padding: 30px;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-item.large {
+        grid-column: span 1;
+    }
+
+    .contact-item {
+        justify-content: center;
+    }
+
+    .contact-item span {
+        font-size: 20px;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .product-card::before {
+        width: 180px;
+        height: 180px;
+        top: 120px;
+    }
+
+    .feature-item::before {
+        width: 120px;
+        height: 120px;
+        top: 20px;
+    }
+}
+
+
+
+
+/*sdelal gemini*/
+.logo h1 span, 
+.one-left-up h1 span,
+.about-content h1 span, 
+.products-title h1 span, 
+.events-title h1 span, 
+.contacts-content h1 span,
+.footer-brand h2 span {
+    background: linear-gradient(135deg, #35C66B 0%, #237249 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.btn-primary, 
+.btn-video, 
+.btn-buy, 
+.btn-more,
+.scroll-up {
+    background: linear-gradient(135deg, #35C66B 0%, #237249 100%) !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover, .btn-video:hover, .btn-buy:hover, .btn-more:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(35, 114, 73, 0.3);
+}
+
+.contact-icon {
+    width: 40px;
+    height: 40px;
+    filter: invert(56%) sepia(87%) saturate(378%) hue-rotate(85deg) brightness(95%) contrast(91%);
+}
